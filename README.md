@@ -1,16 +1,53 @@
-# Introduction to Repository Management
+# 🧰 本地媒体工具包 (Local Media Toolkit)
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+> 一款**免安装、纯本地运行、保护隐私**的单文件网页版效率神器。
+> 专为自媒体运营、电商卖家、闲鱼玩家打造，解决日常图片批量处理和文案排版烦恼。
 
-Hey xingxing1iu!
+![界面预览](这里可以放一张你图8的截图，如果不会上传图床可以删掉这行)
+*(注：全部功能在浏览器本地完成，图片和文字绝对不上传云端，不占电脑内存。)*
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+## ✨ 核心功能 (7大合一)
 
-Remember, it's self-paced so feel free to take a break! ☕️
+包含以下功能面板，互不干扰：
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/xingxing1iu/local-media-toolkit/issues/1)
+**🖼️ 图片处理**
+*   **批量图片处理**：一键批量压缩、加水印、转格式、改尺寸，打包 ZIP 下载。
+*   **批量处理预检**：动手前先出风险清单（裁切比例、放大幅度），不修改原图。
+*   **加白边 / 圆角**：一键生成 1:1 或 3:4（小红书适配）图片，支持自定义背景色。
+*   **抠图转矢量**：取色移除背景，描摹成真正的 SVG 路径，支持导出 PNG/SVG（设计师狂喜）。
+*   **图片对比生成**：粘贴前后两张图，生成带标注的对比图，可拖拽排版。
+
+**📝 内容创作**
+*   **图文批量出图**：输入标题和正文，自动分页排版，生成 2 倍高清长图（内置多套模板）。
+*   **违禁词检测**：本地扫描文案雷区，高亮提示，支持一键安全替换与自定义屏蔽词。
+
+## 🚀 如何使用？
+
+由于是单文件 HTML 架构，**无需安装任何软件，无需配置环境**。
+
+### 📱 方式一：手机端在线使用（最方便）
+直接在手机浏览器输入以下网址：
+👉 **[https://xingxing-liu.github.io/本地媒体工具包/](https://xingxing-liu.github.io/本地媒体工具包/)** 
+*(注：请把上面的链接换成你实际生成的链接。建议在浏览器中“添加到主屏幕”，像 App 一样使用)*
+
+### 💻 方式二：电脑端本地使用（断网可用，保护隐私）
+1. 下载仓库中的 `index.html` 文件。
+2. **请勿直接双击打开！** 
+3. 右键点击该文件 -> 选择 **“打开方式”** -> 选择 **Google Chrome** 或 **Microsoft Edge** 浏览器。
+
+## ⚠️ 注意事项与常见问题 (必看)
+
+1. **浏览器推荐**：强烈建议使用 Chrome（谷歌）、Edge 或 Safari 浏览器。**不要使用 IE 浏览器或部分软件的兼容模式**，可能会导致界面错乱。
+2. **内存限制**：由于是纯浏览器本地运算，如果单次处理**超大批量**的高清图片（如超过 50 张 4K 图片），浏览器可能会短暂卡顿。建议分批处理。
+3. **刷新重置**：网页刷新后，未点击下载的数据会丢失，请处理完毕后及时点击“打包下载”。
+4. **兼容性**：支持 Windows / Mac / 安卓 / 苹果手机。
+
+## 🛒 关于购买与售后
+
+本工具已在闲鱼同步上架，如需获取可断网运行的完整纯净版或定制服务，请前往闲鱼搜索。
+
+*   **虚拟商品声明**：本软件为虚拟产品，一经发出（或提供链接），**不退不换**，拍前有疑问请随时咨询。
+*   **免责声明**：本工具仅供学习与提高日常工作效率使用，请勿用于非法用途。
 
 ---
-
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
-
+*Powered by Local Toolkit*
